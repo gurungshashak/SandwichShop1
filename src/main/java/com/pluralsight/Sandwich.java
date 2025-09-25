@@ -1,11 +1,16 @@
 package com.pluralsight;
 
+import java.util.Scanner;
+
 public class Sandwich {
     public static void main(String[] args) {
         double regPrice = 5.45;
         double lagPrice = 8.95;
 
-        int age = 16;
+        Scanner input = new Scanner(System.in);
+        System.out.print("How Old are you: ");
+        int age = input.nextInt();
+
 
         if (age <= 17) {
             System.out.println("Regual price is " + (regPrice -(regPrice*.10)));
