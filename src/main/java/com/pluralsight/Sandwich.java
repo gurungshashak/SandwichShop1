@@ -10,7 +10,7 @@ public class Sandwich {
         Scanner input = new Scanner(System.in);
         System.out.print("How Old are you: ");
         int age = input.nextInt();
-
+        input.nextLine();
 
         if (age <= 17) {
             System.out.println("Regual price is " + (regPrice -(regPrice*.10)));
@@ -23,6 +23,18 @@ public class Sandwich {
             System.out.println("Large price is " + lagPrice);
 
         }
+
+        System.out.print("Would you like load (yes/no): ");
+        String load = input.nextLine();
+
+        if (load.equals("yes")) {
+            regPrice = regPrice + 1;
+            lagPrice = lagPrice + 1;
+        }
+        System.out.println("Reugal price is " + regPrice);
+        System.out.println("Lag price is " + lagPrice);
+
+
 
 
     }
